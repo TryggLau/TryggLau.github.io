@@ -24,3 +24,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .callbar{display:none}@media(max-width:800px){body{padding-bottom:62px}.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(2,1fr);background:#142735;box-shadow:0 -4px 16px rgba(0,0,0,.18)}.callbar a{min-height:58px;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font:800 .8rem/1 Inter,system-ui,"Segoe UI",sans-serif;letter-spacing:.06em;text-transform:uppercase;border-left:1px solid rgba(255,255,255,.14)}.callbar a:first-child{background:#d56f45;color:#15120f;border:0}}
+@media(max-width:800px){.nav-links{flex-wrap:wrap;overflow:visible;gap:2px 20px}.nav-links .nav-cta{display:none}}

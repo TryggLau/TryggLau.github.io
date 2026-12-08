@@ -43,3 +43,4 @@ footer{background:var(--char2);color:#b5aa9b;padding:38px 0;font-size:.85rem}.fo
 @media(max-width:480px){.facts{grid-template-columns:1fr}.facts div{padding:14px 0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .callbar{display:none}@media(max-width:800px){body{padding-bottom:62px}.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(3,1fr);background:#1f1b17;box-shadow:0 -4px 16px rgba(0,0,0,.18)}.callbar a{min-height:58px;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font:800 .8rem/1 Inter,system-ui,"Segoe UI",sans-serif;letter-spacing:.06em;text-transform:uppercase;border-left:1px solid rgba(255,255,255,.14)}.callbar a:first-child{background:#e8b64a;color:#15120f;border:0}}
+@media(max-width:800px){.nav-links{flex-wrap:wrap;overflow:visible;gap:2px 20px}.nav-links .nav-cta{display:none}}

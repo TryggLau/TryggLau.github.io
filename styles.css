@@ -224,3 +224,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   .phonebar a:first-child{background:var(--yellow);color:var(--ink)}
 }
 @media(max-width:520px){.screen{aspect-ratio:3/4}}
+/* package label sits in the card text, not over the preview */
+.pkg{position:static;align-self:flex-start;font-size:13px}
+@media(max-width:760px){.top{position:static}}
