@@ -297,7 +297,7 @@
 {
   const screens=document.querySelectorAll('.screen');
   // On phones, show each demo's phone layout (390px wide) instead of a shrunken desktop view.
-  const fit=()=>screens.forEach(el=>{const f=el.querySelector('iframe');if(!f)return;const base=el.clientWidth<520?390:1280,k=el.clientWidth/base;f.style.width=base+'px';f.style.height=el.clientHeight/k+'px';f.style.transform='scale('+k+')';});
+  const fit=()=>screens.forEach(el=>{const f=el.querySelector('iframe');if(!f)return;const base=innerWidth<700?390:1280,k=el.clientWidth/base;f.style.width=base+'px';f.style.height=el.clientHeight/k+'px';f.style.transform='scale('+k+')';});
   const ro=new ResizeObserver(fit);
   screens.forEach(el=>ro.observe(el));
 
